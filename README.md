@@ -61,7 +61,7 @@ flowchart LR
     C --> D[Net implementation envelope M]
     E[Compliance cost κF] --> D
     F[Concessional support Γ] --> D
-    D --> G[Ecological production I(t)]
+    D --> G[Ecological production "I(t)"]
     G --> H[Composite biodiversity index]
     H --> I[Ecosystem-service value Venv]
     I --> J[Benefit-cost ratio BCR]
@@ -83,19 +83,6 @@ lemur_bond/
 ├── 04_irf_resilience.py            # Stochastic IRF, recovery time, critical probability
 ├── 05_policy_scenarios.py          # Governance, guarantee, and climate-stress scenarios
 ├── main.py                         # Full orchestrator and output audit
-│
-├── fig_01a_price_greenium.png       # Pricing and default-risk diagnostics
-├── fig_01b_kpi_coupon.png           # KPI coupon profiles
-├── fig_01c_pbar_heatmap.png         # Implicit default threshold heatmap
-├── fig_02a_impact_trajectory.png    # Ecological trajectory sensitivity
-├── fig_02b_composite_index.png      # Composite index decomposition
-├── fig_02c_venv_bcr_sensitivity.png # Environmental value and BCR sensitivity
-├── fig_03a_mc_distributions.png     # Monte Carlo output distributions
-├── fig_03b_mc_scatter.png           # BCR and V_env joint distribution
-├── fig_03c_tornado_chart.png        # Tornado sensitivity chart
-├── fig_04a_irf_main.png             # Stochastic impulse response
-├── fig_04b_resilience_metrics.png   # Recovery and critical-probability grid
-├── fig_04c_distribution_horizons.png# Shock distribution by horizon
 │
 ├── table_01_calibration.csv         # Reference scenario indicators
 ├── table_02_venv_bcr.csv            # Ecological scenarios
