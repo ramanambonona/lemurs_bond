@@ -61,7 +61,7 @@ flowchart LR
     C --> D[Net implementation envelope M]
     E[Compliance cost κF] --> D
     F[Concessional support Γ] --> D
-    D --> G[Ecological production It]
+    D --> G["Ecological production I(t)"]
     G --> H[Composite biodiversity index]
     H --> I[Ecosystem-service value Venv]
     I --> J[Benefit-cost ratio BCR]
