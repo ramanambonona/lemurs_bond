@@ -1,0 +1,5 @@
+Scenario,M (M USD),beta,delta,Ve (k USD),V_env (M USD),BCR
+"Pessimistic (beta=0.6, delta=0.04)",7.86,0.6,0.04,5.0,105.59,9.41
+Reference,10.34,0.8,0.02,10.0,433.71,39.79
+"Optimistic (beta=0.9, delta=0.01)",11.45,0.9,0.01,15.0,943.02,86.84
+High Ve (x 2),10.34,0.8,0.02,20.0,867.43,79.58

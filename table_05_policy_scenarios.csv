@@ -1,0 +1,6 @@
+Scenario,eta (%),kappa (%),p (%),alpha,beta,delta,Gamma (M USD),M (M USD),P0 (M USD),C_tot (M USD),V_env (M USD),BCR,pbar (%),T_R (years),I(0),I(T),Interpretation
+Baseline,0.5,0.2,1.0,0.85,0.8,0.02,0.0,10.34,12.19,10.9,433.71,39.79,2.38,4,5000.0,4094.0,Reference calibration.
+Weak governance,0.1,0.6,3.5,0.65,0.75,0.04,0.0,7.61,11.8,9.16,280.8,30.65,2.0,7,3535.0,2370.0,"Low credibility, costly monitoring, weak fiscal buffer."
+Strong governance,0.7,0.25,0.6,0.9,0.82,0.015,0.5,11.62,12.39,11.31,511.7,45.26,2.57,3,5767.0,4964.0,"Credible monitoring, independent verification, high persistence."
+Multilateral guarantee,0.9,0.3,0.4,0.88,0.82,0.018,2.0,13.05,12.59,11.53,555.04,48.12,2.76,2,6341.0,5297.0,"Partial guarantee, concessional support, and technical assistance reduce perceived risk."
+Climate stress,0.4,0.35,1.5,0.82,0.78,0.035,0.75,10.63,12.09,10.58,395.72,37.41,2.29,11,4875.0,3436.0,"Severe shocks increase depreciation and recovery time, partly cushioned by contingency support."
